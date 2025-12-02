@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub API Consumption</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/water.css@2/out/water.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" type="module"></script>
+</head>
+<body>
+    <header>
+        <h1>GitHub API Consumption</h1>
+    </header>
+    <main>
+        <form id="frmUser">
+            <fieldset>
+                <div>
+                    <label for="txtUsername">Username</label>
+                    <input type="text" id="txtUsername" required>
+                </div>
+                <div>
+                    <button type="submit">Find repos</button>
+                </div>
+            </fieldset>
+        </form>
+        <section id="error" class="hidden">
+            <p></p>
+        </section>
+        <section id="repos">
+            <template id="repo">
+                <article>
+                    <p class="repo-name"><button></button></p>
+                    <p class="repo-description"></p>
+                    <p class="repo-created-at"></p>
+                    <section class="repo-files">
+                        <template id="file">
+                            <li><button></button></li>
+                        </template>
+                        <template id="file-content">
+                            <p class="repo-file-content"></p>
+                        </template>
+                    </section>
+                </article>
+            </template>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Arturo Mora-Rioja</p>
+    </footer>
+</body>
+</html>
