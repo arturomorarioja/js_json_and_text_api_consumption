@@ -40,7 +40,9 @@ const showRepos = (data) => {
 
         fragment.appendChild(repoCard);
     });
-    document.querySelector('#repos').appendChild(fragment);
+    const repoSection = document.querySelector('#repos');
+    repoSection.innerHTML = '';
+    repoSection.appendChild(fragment);
 };
 
 const showRepoFiles = function(repo, username, button) {
